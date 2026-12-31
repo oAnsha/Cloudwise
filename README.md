@@ -2,9 +2,9 @@
 
 ## 1. Project Overview
 - **Project Name:** CloudWise (React + Node.js/Express + Neon Postgres)
-- **Student Name:** `REPLACE_WITH_YOUR_FULL_NAME`
-- **University Roll Number:** `REPLACE_WITH_YOUR_ROLL_NO`
-- **Section:** `REPLACE_WITH_YOUR_SECTION` (CSE 1 / CSE 2 / CSE 3 / CSE AIML / CSE DS)
+- **Student Name:** Ansh Ojha
+- **University Roll Number:** `2500320100225`
+- **Section:** CSE-13
 - **Problem Chosen:** Problem 2 — CloudWise (Cloud Hackathon 2026 · Fundamental Cloud Computing `25VA302`)
 - **Summary (≤15 words):** Advises cloud service/deployment models, compares ABES Cloud costs, and simulates 24-hour elastic scaling.
 
@@ -128,9 +128,9 @@ cd server && npm run verify:math
 ---
 
 ## 7. Important Links
-- **Live Frontend (Vercel):** `REPLACE_WITH_VERCEL_URL`
-- **Backend `/health` (Render):** `REPLACE_WITH_RENDER_URL/health`
-- **Public GitHub Repository:** `REPLACE_WITH_GITHUB_REPO_URL`
+- **Live Frontend (Vercel):** https://cloudwise-gules.vercel.app
+- **Backend `/health` (Render):** https://cloudwise-ixp7.onrender.com/health
+- **Public GitHub Repository:** https://github.com/oAnsha/Cloudwise
 - **Demo Video (2–3 min, unlisted):** `REPLACE_WITH_VIDEO_URL`
 - **Architecture Diagram:** [`docs/architecture.svg`](docs/architecture.svg) · [`docs/architecture.png`](docs/architecture.png)
 - **Workflow Diagram:** [`docs/workflow.svg`](docs/workflow.svg) · [`docs/workflow.png`](docs/workflow.png)
