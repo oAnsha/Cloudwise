@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 760" width="1280" height="760" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf9f7"/>
+      <stop offset="55%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f3f5fc"/>
+    </linearGradient>
+    <radialGradient id="auraOrange" cx="0%" cy="0%" r="55%">
+      <stop offset="0%" stop-color="#ff6b35" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ff6b35" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auraPurple" cx="100%" cy="0%" r="50%">
+      <stop offset="0%" stop-color="#ab68e8" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#ab68e8" stop-opacity="0"/>
+    </radialGradient>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111319"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3b6cf7"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#219e57"/>
+    </marker>
+    <marker id="arrPurple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8e48cf"/>
+    </marker>
+    <marker id="arrCoral" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e0531f"/>
+    </marker>
+  </defs>
+
+  <!-- Background & subtle aura -->
+  <rect width="1280" height="760" fill="url(#bg)"/>
+  <rect width="1280" height="760" fill="url(#auraOrange)"/>
+  <rect width="1280" height="760" fill="url(#auraPurple)"/>
+
+  <!-- Header -->
+  <circle cx="52" cy="48" r="10" fill="#111319"/>
+  <circle cx="49" cy="49" r="4" fill="#3ecf7c"/>
+  <circle cx="56" cy="45" r="3" fill="#ff6b35"/>
+  <text x="72" y="56" font-size="27" font-weight="800" fill="#111319" letter-spacing="-0.8">cloudwise<tspan fill="#ff6b35">.</tspan> — Project Workflow Diagram</text>
+  <text x="72" y="80" font-size="13.5" fill="#555b6e">End-to-end flow: React (Vite) on Vercel · Node.js (Express 5) on Render · Neon Free Postgres · Problem 2 (25VA302)</text>
+
+  <!-- Palette dots top right -->
+  <circle cx="1152" cy="52" r="7" fill="#ff6b35"/>
+  <circle cx="1174" cy="52" r="7" fill="#ffd13b"/>
+  <circle cx="1196" cy="52" r="7" fill="#3ecf7c"/>
+  <circle cx="1218" cy="52" r="7" fill="#3b6cf7"/>
+  <circle cx="1240" cy="52" r="7" fill="#ab68e8"/>
+
+  <!-- Section Label Row 1 -->
+  <text x="40" y="114" font-size="11.5" font-weight="800" fill="#555b6e" letter-spacing="1.2">STEP A · LIVE REQUEST &amp; CALCULATION PIPELINE</text>
+
+  <!-- Card 01: Boot -->
+  <rect x="40" y="128" width="205" height="162" rx="18" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.8"/>
+  <rect x="40" y="128" width="205" height="10" rx="5" fill="#3b6cf7"/>
+  <rect x="40" y="133" width="205" height="5" fill="#3b6cf7"/>
+  <rect x="56" y="150" width="66" height="22" rx="11" fill="#3b6cf7"/>
+  <text x="89" y="165" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ffffff">01 · BOOT</text>
+  <text x="56" y="196" font-size="14.5" font-weight="800" fill="#111319">App Mount &amp; Config</text>
+  <text x="56" y="218" font-size="11.2" fill="#555b6e">React calls GET /api/config</text>
+  <text x="56" y="236" font-size="11.2" fill="#555b6e">Reads single source of truth:</text>
+  <text x="56" y="255" font-size="10.5" font-weight="700" fill="#2552d4" font-family="ui-monospace, monospace">config/cloudwise.js</text>
+  <text x="56" y="274" font-size="10.5" fill="#7a8094">+ 7 preset templates loaded</text>
+
+  <!-- Arrow 01 -> 02 -->
+  <line x1="247" y1="209" x2="281" y2="209" stroke="#111319" stroke-width="2.2" marker-end="url(#arrDark)"/>
+
+  <!-- Card 02: Input -->
+  <rect x="285" y="128" width="205" height="162" rx="18" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.8"/>
+  <rect x="285" y="128" width="205" height="10" rx="5" fill="#ff6b35"/>
+  <rect x="285" y="133" width="205" height="5" fill="#ff6b35"/>
+  <rect x="301" y="150" width="70" height="22" rx="11" fill="#ff6b35"/>
+  <text x="336" y="165" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ffffff">02 · INPUT</text>
+  <text x="301" y="196" font-size="14.5" font-weight="800" fill="#111319">Workload Form</text>
+  <text x="301" y="218" font-size="11.2" fill="#555b6e">• Users, storage &amp; data-out</text>
+  <text x="301" y="236" font-size="11.2" fill="#555b6e">• 24-hr curve (or template)</text>
+  <text x="301" y="254" font-size="11.2" fill="#555b6e">• OS control / on-campus</text>
+  <text x="301" y="274" font-size="10.5" font-weight="700" fill="#d94d1a">Debounced 150 ms POST</text>
+
+  <!-- Arrow 02 -> 03 -->
+  <line x1="492" y1="209" x2="526" y2="209" stroke="#111319" stroke-width="2.2" marker-end="url(#arrDark)"/>
+
+  <!-- Card 03: Validate -->
+  <rect x="530" y="128" width="205" height="162" rx="18" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.8"/>
+  <rect x="530" y="128" width="205" height="10" rx="5" fill="#ffd13b"/>
+  <rect x="530" y="133" width="205" height="5" fill="#ffd13b"/>
+  <rect x="546" y="150" width="88" height="22" rx="11" fill="#ffd13b"/>
+  <text x="590" y="165" text-anchor="middle" font-size="10.5" font-weight="800" fill="#111319">03 · VALIDATE</text>
+  <text x="546" y="196" font-size="14.5" font-weight="800" fill="#111319">Express + Zod</text>
+  <text x="546" y="218" font-size="11.2" fill="#555b6e">POST /api/estimate hits</text>
+  <text x="546" y="236" font-size="11.2" fill="#555b6e">CORS check &amp; Zod schema:</text>
+  <text x="546" y="255" font-size="10.5" font-weight="700" fill="#7a5800" font-family="ui-monospace, monospace">24 req/s nums, ≥1 user</text>
+  <text x="546" y="274" font-size="10.5" fill="#c94112">Invalid → HTTP 400 JSON</text>
+
+  <!-- Arrow 03 -> 04 -->
+  <line x1="737" y1="209" x2="771" y2="209" stroke="#111319" stroke-width="2.2" marker-end="url(#arrDark)"/>
+
+  <!-- Card 04: Compute -->
+  <rect x="775" y="128" width="220" height="162" rx="18" fill="#ffffff" stroke="#ab68e8" stroke-width="2.2"/>
+  <rect x="775" y="128" width="220" height="10" rx="5" fill="#ab68e8"/>
+  <rect x="775" y="133" width="220" height="5" fill="#ab68e8"/>
+  <rect x="791" y="150" width="88" height="22" rx="11" fill="#ab68e8"/>
+  <text x="835" y="165" text-anchor="middle" font-size="10.5" font-weight="800" fill="#ffffff">04 · COMPUTE</text>
+  <text x="791" y="196" font-size="14.5" font-weight="800" fill="#111319">Pure Math Engine</text>
+  <text x="791" y="218" font-size="10.8" font-weight="700" fill="#7c35bf" font-family="ui-monospace, monospace">lib/calculator.js</text>
+  <text x="791" y="238" font-size="11.2" fill="#555b6e">Runs 6 deterministic modules</text>
+  <text x="791" y="256" font-size="11.2" fill="#555b6e">(expanded below ↓) and</text>
+  <text x="791" y="274" font-size="11.2" fill="#555b6e">returns one full JSON payload</text>
+
+  <!-- Arrow 04 -> 05 -->
+  <line x1="997" y1="209" x2="1031" y2="209" stroke="#111319" stroke-width="2.2" marker-end="url(#arrDark)"/>
+
+  <!-- Card 05: Render -->
+  <rect x="1035" y="128" width="205" height="162" rx="18" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.8"/>
+  <rect x="1035" y="128" width="205" height="10" rx="5" fill="#3ecf7c"/>
+  <rect x="1035" y="133" width="205" height="5" fill="#3ecf7c"/>
+  <rect x="1051" y="150" width="80" height="22" rx="11" fill="#3ecf7c"/>
+  <text x="1091" y="165" text-anchor="middle" font-size="10.5" font-weight="800" fill="#111319">05 · RENDER</text>
+  <text x="1051" y="196" font-size="14.5" font-weight="800" fill="#111319">UI &amp; Charts</text>
+  <text x="1051" y="218" font-size="11.2" fill="#555b6e">• Recommendation hero</text>
+  <text x="1051" y="236" font-size="11.2" fill="#555b6e">• 4 KPI cards &amp; cost table</text>
+  <text x="1051" y="254" font-size="11.2" fill="#555b6e">• Recharts (Day / Night)</text>
+  <text x="1051" y="274" font-size="10.5" font-weight="700" fill="#146c3a">Theme saved in localStorage</text>
+
+  <!-- Connector from 04 down to Step B band -->
+  <line x1="885" y1="290" x2="885" y2="338" stroke="#8e48cf" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrPurple)"/>
+
+  <!-- Step B container -->
+  <rect x="40" y="344" width="1200" height="148" rx="20" fill="#f7f4fc" stroke="#ab68e8" stroke-width="1.6" stroke-dasharray="6 4"/>
+  <rect x="58" y="332" width="350" height="24" rx="12" fill="#ab68e8"/>
+  <text x="233" y="348" text-anchor="middle" font-size="11" font-weight="800" fill="#ffffff" letter-spacing="0.8">STEP B · INSIDE calculator.js (6 MODULES)</text>
+
+  <!-- 6 Module Mini Cards (width=180, gap=14 inside x=58..1222 => 6*180 + 5*14 = 1150 -> x=65) -->
+  <!-- M1 -->
+  <rect x="65" y="370" width="180" height="104" rx="14" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.4"/>
+  <text x="79" y="392" font-size="10.5" font-weight="800" fill="#3b6cf7">1 · INSTANCE SIZING</text>
+  <text x="79" y="416" font-size="10.2" fill="#111319" font-family="ui-monospace, monospace">max(1, ceil(rps ÷</text>
+  <text x="79" y="432" font-size="10.2" fill="#111319" font-family="ui-monospace, monospace"> (capacity × 0.70)))</text>
+  <text x="79" y="458" font-size="10" fill="#555b6e">Hourly target count</text>
+
+  <!-- M2 -->
+  <rect x="259" y="370" width="180" height="104" rx="14" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.4"/>
+  <text x="273" y="392" font-size="10.5" font-weight="800" fill="#ff6b35">2 · 30-DAY COSTS</text>
+  <text x="273" y="416" font-size="10.5" fill="#111319">Compute + ₹2/GB stor.</text>
+  <text x="273" y="433" font-size="10.5" fill="#111319">+ ₹5/GB transfer out</text>
+  <text x="273" y="458" font-size="10" fill="#555b6e">IaaS S/M/L · Res · PaaS · SaaS</text>
+
+  <!-- M3 -->
+  <rect x="453" y="370" width="180" height="104" rx="14" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.4"/>
+  <text x="467" y="392" font-size="10.5" font-weight="800" fill="#d94d1a">3 · ELASTICITY SIM</text>
+  <text x="467" y="416" font-size="10.5" fill="#111319">1-hr scale-up delay</text>
+  <text x="467" y="433" font-size="10.5" fill="#111319">Waste % &amp; ₹ saved</text>
+  <text x="467" y="458" font-size="10" fill="#c94112">Flags SLA breach hours</text>
+
+  <!-- M4 -->
+  <rect x="647" y="370" width="180" height="104" rx="14" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.4"/>
+  <text x="661" y="392" font-size="10.5" font-weight="800" fill="#7c35bf">4 · RULE ENGINE</text>
+  <text x="661" y="416" font-size="10.5" fill="#111319">Service: S1–S4</text>
+  <text x="661" y="433" font-size="10.5" fill="#111319">Deployment: D1–D4</text>
+  <text x="661" y="458" font-size="10" fill="#555b6e">Exact input rationale</text>
+
+  <!-- M5 -->
+  <rect x="841" y="370" width="180" height="104" rx="14" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.4"/>
+  <text x="855" y="392" font-size="10.5" font-weight="800" fill="#188c4b">5 · MIXED PLAN (★)</text>
+  <text x="855" y="416" font-size="10.5" fill="#111319">Reserved base (40% off)</text>
+  <text x="855" y="433" font-size="10.5" fill="#111319">+ On-Demand bursts</text>
+  <text x="855" y="458" font-size="10" fill="#555b6e">Global min over r=0..peak</text>
+
+  <!-- M6 -->
+  <rect x="1035" y="370" width="180" height="104" rx="14" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.4"/>
+  <text x="1049" y="392" font-size="10.5" font-weight="800" fill="#2552d4">6 · BREAK-EVEN (★)</text>
+  <text x="1049" y="416" font-size="10.5" fill="#111319">60-month cumulative</text>
+  <text x="1049" y="433" font-size="10.5" fill="#111319">On-Prem CapEx + OpEx</text>
+  <text x="1049" y="458" font-size="10" fill="#555b6e">vs cloud crossover month</text>
+
+  <!-- Vertical connectors first so pill label sits cleanly above them -->
+  <path d="M 1137 492 L 1137 546" fill="none" stroke="#111319" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrDark)"/>
+  <path d="M 222 492 L 222 546" fill="none" stroke="#219e57" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrGreen)"/>
+  <path d="M 592 492 L 592 546" fill="none" stroke="#8e48cf" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrPurple)"/>
+  <path d="M 887 492 L 887 546" fill="none" stroke="#e0531f" stroke-width="1.8" stroke-dasharray="5 4" marker-end="url(#arrCoral)"/>
+
+  <!-- Section Label Row 3 (solid pill so dashed arrows never cross text) -->
+  <rect x="40" y="516" width="388" height="22" rx="11" fill="#faf9f7" stroke="#e6e5ef" stroke-width="1.2"/>
+  <text x="56" y="531" font-size="10.5" font-weight="800" fill="#555b6e" letter-spacing="1">STEP C · PERSISTENCE, SHARING, EXPORT &amp; EVALUATION</text>
+
+  <!-- Branch 1: Save & Share -->
+  <rect x="40" y="550" width="365" height="142" rx="18" fill="#ecfdf5" stroke="#3ecf7c" stroke-width="2"/>
+  <text x="58" y="576" font-size="11" font-weight="800" fill="#146c3a" letter-spacing="0.6">SAVE &amp; SHARE · NEON FREE POSTGRES</text>
+  <text x="58" y="599" font-size="13.5" font-weight="800" fill="#111319">POST /api/scenarios → /scenario/:id</text>
+  <text x="58" y="622" font-size="11.2" fill="#2d4a39">1. Server recomputes estimate (anti-tamper)</text>
+  <text x="58" y="640" font-size="11.2" fill="#2d4a39">2. Inserts JSONB row into Neon scenarios table</text>
+  <text x="58" y="658" font-size="11.2" fill="#2d4a39">3. Generates unique hex ID &amp; copyable share URL</text>
+  <text x="58" y="676" font-size="10.5" font-weight="700" fill="#146c3a">vercel.json SPA rewrite prevents 404 on refresh</text>
+
+  <!-- Branch 2: List & Compare -->
+  <rect x="445" y="550" width="295" height="142" rx="18" fill="#ffffff" stroke="#ab68e8" stroke-width="1.8"/>
+  <text x="463" y="576" font-size="11" font-weight="800" fill="#7c35bf" letter-spacing="0.6">MANAGE &amp; COMPARE</text>
+  <text x="463" y="599" font-size="13.5" font-weight="800" fill="#111319">/scenarios  &amp;  /compare</text>
+  <text x="463" y="622" font-size="11.2" fill="#555b6e">• GET /api/scenarios (saved cards)</text>
+  <text x="463" y="640" font-size="11.2" fill="#555b6e">• DELETE /api/scenarios/:id</text>
+  <text x="463" y="658" font-size="11.2" fill="#555b6e">• Side-by-side diff table &amp; chart</text>
+  <text x="463" y="676" font-size="10.5" font-weight="700" fill="#7c35bf">Supports ?a=ID1&amp;b=ID2 URLs</text>
+
+  <!-- Branch 3: Client PDF Export -->
+  <rect x="780" y="550" width="215" height="142" rx="18" fill="#fff5f0" stroke="#ff6b35" stroke-width="1.8"/>
+  <text x="798" y="576" font-size="11" font-weight="800" fill="#c94112" letter-spacing="0.6">EXPORT (BROWSER)</text>
+  <text x="798" y="599" font-size="13.5" font-weight="800" fill="#111319">PDF &amp; JSON Report</text>
+  <text x="798" y="622" font-size="11.2" fill="#5c3526">• jsPDF + autoTable</text>
+  <text x="798" y="640" font-size="11.2" fill="#5c3526">• Cost + 24h breach log</text>
+  <text x="798" y="658" font-size="11.2" fill="#5c3526">• 1-click JSON download</text>
+  <text x="798" y="676" font-size="10.5" font-weight="700" fill="#c94112">Zero object storage used</text>
+
+  <!-- Branch 4: Health & Viva -->
+  <rect x="1035" y="550" width="205" height="142" rx="18" fill="#111319"/>
+  <text x="1053" y="576" font-size="11" font-weight="800" fill="#ffd13b" letter-spacing="0.6">EVALUATOR &amp; VIVA</text>
+  <text x="1053" y="599" font-size="13.5" font-weight="800" fill="#ffffff">GET /health</text>
+  <text x="1053" y="622" font-size="10.2" fill="#3ecf7c" font-family="ui-monospace, monospace">{ roll_no, problem: 2,</text>
+  <text x="1053" y="638" font-size="10.2" fill="#3ecf7c" font-family="ui-monospace, monospace">  commit: "a1b2c3d" }</text>
+  <text x="1053" y="661" font-size="10.5" fill="#cbd5e1">Reads RENDER_GIT_COMMIT</text>
+  <text x="1053" y="677" font-size="10.5" fill="#cbd5e1">Stateless · No card · Free</text>
+
+  <!-- Footer bar -->
+  <rect x="40" y="710" width="1200" height="34" rx="17" fill="#ffffff" stroke="#e6e5ef" stroke-width="1.3"/>
+  <circle cx="62" cy="727" r="5" fill="#3ecf7c"/>
+  <text x="76" y="731" font-size="11" fill="#475569">
+    <tspan font-weight="800" fill="#111319">Viva live change flow:</tspan> Edit <tspan font-weight="700" fill="#2552d4" font-family="ui-monospace, monospace">server/src/config/cloudwise.js</tspan> → push to GitHub → Render auto-redeploys → UI, /how-we-decide &amp; /api/estimate all update together.
+  </text>
+</svg>

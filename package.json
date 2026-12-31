@@ -1,0 +1,13 @@
+{
+  "name": "cloudwise-react-node",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CloudWise — React (Vite) + Node.js (Express) + Neon Postgres for Cloud Hackathon 2026 (Problem 2)",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "start:server": "npm --prefix server start",
+    "build:client": "npm --prefix client run build",
+    "verify:math": "npm --prefix server run verify:math"
+  }
+}

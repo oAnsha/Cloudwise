@@ -1,0 +1,145 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode (.dark on <html>) in Tailwind CSS v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --cw-bg: #faf9f7;
+  --cw-surface: #ffffff;
+  --cw-ink: #111319;
+  --cw-muted: #555b6e;
+  --cw-border: #e6e5ef;
+
+  /* Geometric accent palette inspired by Bauhaus / Nunito / DSM shots */
+  --cw-coral: #ff6b35;
+  --cw-mint: #3ecf7c;
+  --cw-blue: #3b6cf7;
+  --cw-yellow: #ffd13b;
+  --cw-lavender: #ab68e8;
+}
+
+.dark {
+  --cw-bg: #0c0e14;
+  --cw-surface: #141722;
+  --cw-ink: #f4f5f9;
+  --cw-muted: #9aa2b8;
+  --cw-border: #252a3b;
+}
+
+html,
+body {
+  background-color: var(--cw-bg);
+  color: var(--cw-ink);
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, "Cascadia Code", Menlo, Consolas,
+    monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft peach/coral/pink/blue mesh corner glow matching the reference design */
+.cw-aura-bg {
+  background-color: var(--cw-bg);
+  background-image:
+    radial-gradient(640px circle at 0% 0%, rgba(255, 134, 71, 0.16), transparent 62%),
+    radial-gradient(560px circle at 18% 0%, rgba(235, 108, 174, 0.14), transparent 58%),
+    radial-gradient(620px circle at 100% 4%, rgba(59, 108, 247, 0.08), transparent 60%),
+    radial-gradient(520px circle at 92% 96%, rgba(62, 207, 124, 0.09), transparent 60%);
+}
+
+.dark .cw-aura-bg {
+  background-image:
+    radial-gradient(700px circle at 2% 0%, rgba(255, 107, 53, 0.15), transparent 60%),
+    radial-gradient(600px circle at 22% 4%, rgba(171, 104, 232, 0.14), transparent 58%),
+    radial-gradient(640px circle at 98% 6%, rgba(59, 108, 247, 0.14), transparent 58%),
+    radial-gradient(540px circle at 90% 95%, rgba(62, 207, 124, 0.08), transparent 60%);
+}
+
+/* Subtle Bauhaus dot grid for hero card */
+.cw-dot-grid {
+  background-image: radial-gradient(rgba(17, 19, 25, 0.07) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dark .cw-dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Crisp offset shadow card accent used on pill CTAs */
+.cw-pill-btn {
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.cw-pill-btn:hover {
+  transform: translateY(-1px);
+}
+
+.cw-pill-btn:active {
+  transform: translateY(0px);
+}
+
+/* Tactile toggle switch (echoing the green pill toggle in the reference) */
+.cw-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 44px;
+  height: 24px;
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+}
+
+.cw-switch-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.22);
+  transform: translateX(3px);
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.cw-switch[data-checked="true"] .cw-switch-thumb {
+  transform: translateX(23px);
+}
+
+/* Floating gentle motion for geometric badges */
+@keyframes cw-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+.cw-float {
+  animation: cw-float 5.5s ease-in-out infinite;
+}
+
+.cw-float-delay {
+  animation: cw-float 6.5s ease-in-out 1.2s infinite;
+}
+
+@media print {
+  header,
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body,
+  .cw-aura-bg {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+  }
+  .print-card {
+    box-shadow: none !important;
+    border-color: #cbd5e1 !important;
+    break-inside: avoid;
+  }
+}
